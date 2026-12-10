@@ -33,8 +33,8 @@
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.95",
-        "pestphp/pest": "^5.3",
-        "vimeo/psalm": "^7.0"
+        "pestphp/pest": "^5.4",
+        "vimeo/psalm": "^7.34"
     },
     "autoload": {
         "psr-4": {
